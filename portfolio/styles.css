@@ -1,0 +1,12 @@
+:root{--bg:#0f1724;--card:#111827;--muted:#9ca3af;--accent:#06b6d4;--text:#e6eef2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;background:linear-gradient(180deg,#071021 0%,#0f1724 100%);color:var(--text);padding:2rem}
+.container{max-width:900px;margin:2rem auto;background:rgba(255,255,255,0.02);padding:2rem;border-radius:12px}
+.site-header{text-align:center}
+.name{font-size:2rem;margin-bottom:.25rem}
+.role{color:var(--muted)}
+h2{margin-top:1rem;color:var(--accent)}
+.projects-list{list-style:none;margin-top:.5rem}
+.projects-list li{padding:.75rem;border-radius:8px;background:rgba(255,255,255,0.01);margin-bottom:.5rem}
+.site-footer{text-align:center;margin-top:1.5rem;color:var(--muted)}
+@media(min-width:768px){.container{padding:3rem}}
